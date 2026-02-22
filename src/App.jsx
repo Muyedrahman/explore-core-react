@@ -10,7 +10,7 @@ function App() {
       <h1>React Core Concepts </h1>
       <ToDo task="Learn React" isDone={true}></ToDo>
       <ToDo task="Revise JS" isDone={false}></ToDo>
-      <ToDo task="Take a shower" isDone={false}></ToDo>
+      <ToDo task="Take a shower" isDone={true}></ToDo>
 
 
 
